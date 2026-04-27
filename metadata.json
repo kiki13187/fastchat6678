@@ -1,0 +1,5 @@
+{
+  "name": "FastChat",
+  "description": "Une application de chat ultra-rapide avec 3FA, appels vocaux et partage d'écran.",
+  "requestFramePermissions": ["microphone", "camera", "display-capture"]
+}
